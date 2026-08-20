@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "omni-angle-face"
+version = "0.1.0"
+description = "A real-time, rotation-invariant face detection and identification tool using OpenCV and face_recognition."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [
+    { name = "Mohsen" }
+]
+keywords = [
+    "computer-vision",
+    "face-recognition",
+    "opencv",
+    "face-detection",
+    "rotation-invariant"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Image Processing",
+]
+
+dependencies = [
+    "opencv-python>=4.8.0",
+    "face-recognition>=1.3.0",
+    "numpy>=1.24.0"
+]
+
+[project.urls]
+"Homepage" = "https://github.com/MohsenRahbar/omni-angle-face"
+"Bug Tracker" = "https://github.com/MohsenRahbar/omni-angle-face/issues"
